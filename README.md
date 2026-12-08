@@ -15,6 +15,7 @@ The script writes this checkout (`../censorra-legal` by default, or `CENSORRA_LE
 - https://uladzislauzahnetau.github.io/censorra-legal/
 - https://uladzislauzahnetau.github.io/censorra-legal/privacy.html
 - https://uladzislauzahnetau.github.io/censorra-legal/terms.html
+- https://uladzislauzahnetau.github.io/censorra-legal/notices.html
 - https://uladzislauzahnetau.github.io/censorra-legal/support.html
 - Russian: the same paths under `https://uladzislauzahnetau.github.io/censorra-legal/ru/`
 
